@@ -1,0 +1,421 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Carne 1kg",
+      "preco": 28.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 2,
+      "nome": "Carne 1kg",
+      "preco": 26.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 3,
+      "nome": "Carne 1kg",
+      "preco": 27.80,
+      "mercadoId": 3
+    },
+    {
+      "id": 4,
+      "nome": "Carne 1kg",
+      "preco": 29.50,
+      "mercadoId": 4
+    },
+    {
+      "id": 5,
+      "nome": "Carne 1kg",
+      "preco": 28.20,
+      "mercadoId": 5
+    },
+    {
+      "id": 6,
+      "nome": "Leite 1L",
+      "preco": 4.50,
+      "mercadoId": 1
+    },
+    {
+      "id": 7,
+      "nome": "Leite 1L",
+      "preco": 4.20,
+      "mercadoId": 2
+    },
+    {
+      "id": 8,
+      "nome": "Leite 1L",
+      "preco": 4.40,
+      "mercadoId": 3
+    },
+    {
+      "id": 9,
+      "nome": "Leite 1L",
+      "preco": 4.80,
+      "mercadoId": 4
+    },
+    {
+      "id": 10,
+      "nome": "Leite 1L",
+      "preco": 4.60,
+      "mercadoId": 5
+    },
+    {
+      "id": 11,
+      "nome": "Feijão 1kg",
+      "preco": 8.50,
+      "mercadoId": 1
+    },
+    {
+      "id": 12,
+      "nome": "Feijão 1kg",
+      "preco": 7.90,
+      "mercadoId": 2
+    },
+    {
+      "id": 13,
+      "nome": "Feijão 1kg",
+      "preco": 8.20,
+      "mercadoId": 3
+    },
+    {
+      "id": 14,
+      "nome": "Feijão 1kg",
+      "preco": 8.80,
+      "mercadoId": 4
+    },
+    {
+      "id": 15,
+      "nome": "Feijão 1kg",
+      "preco": 8.10,
+      "mercadoId": 5
+    },
+    {
+      "id": 16,
+      "nome": "Arroz 5kg",
+      "preco": 5.50,
+      "mercadoId": 1
+    },
+    {
+      "id": 17,
+      "nome": "Arroz 5kg",
+      "preco": 4.90,
+      "mercadoId": 2
+    },
+    {
+      "id": 18,
+      "nome": "Arroz 5kg",
+      "preco": 5.20,
+      "mercadoId": 3
+    },
+    {
+      "id": 19,
+      "nome": "Arroz 5kg",
+      "preco": 5.80,
+      "mercadoId": 4
+    },
+    {
+      "id": 20,
+      "nome": "Arroz 5kg",
+      "preco": 5.30,
+      "mercadoId": 5
+    },
+    {
+      "id": 21,
+      "nome": "Farinha de Trigo 1kg",
+      "preco": 4.80,
+      "mercadoId": 1
+    },
+    {
+      "id": 22,
+      "nome": "Farinha de Trigo 1kg",
+      "preco": 4.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 23,
+      "nome": "Farinha de Trigo 1kg",
+      "preco": 4.60,
+      "mercadoId": 3
+    },
+    {
+      "id": 24,
+      "nome": "Farinha de Trigo 1kg",
+      "preco": 5.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 25,
+      "nome": "Farinha de Trigo 1kg",
+      "preco": 4.90,
+      "mercadoId": 5
+    },
+    {
+      "id": 26,
+      "nome": "Batata 1kg",
+      "preco": 5.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 27,
+      "nome": "Batata 1kg",
+      "preco": 5.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 28,
+      "nome": "Batata 1kg",
+      "preco": 5.70,
+      "mercadoId": 3
+    },
+    {
+      "id": 29,
+      "nome": "Batata 1kg",
+      "preco": 6.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 30,
+      "nome": "Batata 1kg",
+      "preco": 6.00,
+      "mercadoId": 5
+    },
+    {
+      "id": 31,
+      "nome": "Tomate 1kg",
+      "preco": 7.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 32,
+      "nome": "Tomate 1kg",
+      "preco": 7.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 33,
+      "nome": "Tomate 1kg",
+      "preco": 7.70,
+      "mercadoId": 3
+    },
+    {
+      "id": 34,
+      "nome": "Tomate 1kg",
+      "preco": 8.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 35,
+      "nome": "Tomate 1kg",
+      "preco": 8.00,
+      "mercadoId": 5
+    },
+    {
+      "id": 36,
+      "nome": "Pão 500g",
+      "preco": 5.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 37,
+      "nome": "Pão 500g",
+      "preco": 5.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 38,
+      "nome": "Pão 500g",
+      "preco": 5.70,
+      "mercadoId": 3
+    },
+    {
+      "id": 39,
+      "nome": "Pão 500g",
+      "preco": 6.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 40,
+      "nome": "Pão 500g",
+      "preco": 6.00,
+      "mercadoId": 5
+    },
+    {
+      "id": 41,
+      "nome": "Café 500g",
+      "preco": 12.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 42,
+      "nome": "Café 500g",
+      "preco": 11.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 43,
+      "nome": "Café 500g",
+      "preco": 12.20,
+      "mercadoId": 3
+    },
+    {
+      "id": 44,
+      "nome": "Café 500g",
+      "preco": 13.50,
+      "mercadoId": 4
+    },
+    {
+      "id": 45,
+      "nome": "Café 500g",
+      "preco": 12.80,
+      "mercadoId": 5
+    },
+    {
+      "id": 46,
+      "nome": "Banana 1kg",
+      "preco": 4.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 47,
+      "nome": "Banana 1kg",
+      "preco": 4.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 48,
+      "nome": "Banana 1kg",
+      "preco": 4.70,
+      "mercadoId": 3
+    },
+    {
+      "id": 49,
+      "nome": "Banana 1kg",
+      "preco": 5.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 50,
+      "nome": "Banana 1kg",
+      "preco": 5.00,
+      "mercadoId": 5
+    },
+    {
+      "id": 51,
+      "nome": "Açúcar 1kg",
+      "preco": 4.20,
+      "mercadoId": 1
+    },
+    {
+      "id": 52,
+      "nome": "Açúcar 1kg",
+      "preco": 3.80,
+      "mercadoId": 2
+    },
+    {
+      "id": 53,
+      "nome": "Açúcar 1kg",
+      "preco": 4.00,
+      "mercadoId": 3
+    },
+    {
+      "id": 54,
+      "nome": "Açúcar 1kg",
+      "preco": 4.50,
+      "mercadoId": 4
+    },
+    {
+      "id": 55,
+      "nome": "Açúcar 1kg",
+      "preco": 4.10,
+      "mercadoId": 5
+    },
+    {
+      "id": 56,
+      "nome": "Óleo 900ml",
+      "preco": 6.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 57,
+      "nome": "Óleo 900ml",
+      "preco": 6.50,
+      "mercadoId": 2
+    },
+    {
+      "id": 58,
+      "nome": "Óleo 900ml",
+      "preco": 6.70,
+      "mercadoId": 3
+    },
+    {
+      "id": 59,
+      "nome": "Óleo 900ml",
+      "preco": 7.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 60,
+      "nome": "Óleo 900ml",
+      "preco": 6.80,
+      "mercadoId": 5
+    },
+    {
+      "id": 61,
+      "nome": "Manteiga 200g",
+      "preco": 8.90,
+      "mercadoId": 1
+    },
+    {
+      "id": 62,
+      "nome": "Manteiga 200g",
+      "preco": 8.20,
+      "mercadoId": 2
+    },
+    {
+      "id": 63,
+      "nome": "Manteiga 200g",
+      "preco": 8.50,
+      "mercadoId": 3
+    },
+    {
+      "id": 64,
+      "nome": "Manteiga 200g",
+      "preco": 9.20,
+      "mercadoId": 4
+    },
+    {
+      "id": 65,
+      "nome": "Manteiga 200g",
+      "preco": 8.80,
+      "mercadoId": 5
+    }
+  ],
+  "mercados": [
+    {
+      "id": 1,
+      "nome": "São Luiz Supermercado",
+      "endereco": "Av. Miguel Correia de Amorim"
+    },
+    {
+      "id": 2,
+      "nome": "Atacadão",
+      "endereco": "AL-220"
+    },
+    {
+      "id": 3,
+      "nome": "Popular Alimentos",
+      "endereco": "AL-220"
+    },
+    {
+      "id": 4,
+      "nome": "BellaCompra",
+      "endereco": "Rua São João"
+    },
+    {
+      "id": 5,
+      "nome": "15 de Novembro",
+      "endereco": "Rua 15 de Novembro"
+    }
+  ]
+}
