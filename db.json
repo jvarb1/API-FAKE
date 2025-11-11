@@ -152,242 +152,32 @@
     },
     {
       "id": 26,
-      "nome": "Batata 1kg",
-      "preco": 5.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 27,
-      "nome": "Batata 1kg",
-      "preco": 5.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 28,
-      "nome": "Batata 1kg",
-      "preco": 5.70,
-      "mercadoId": 3
-    },
-    {
-      "id": 29,
-      "nome": "Batata 1kg",
-      "preco": 6.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 30,
-      "nome": "Batata 1kg",
-      "preco": 6.00,
-      "mercadoId": 5
-    },
-    {
-      "id": 31,
-      "nome": "Tomate 1kg",
-      "preco": 7.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 32,
-      "nome": "Tomate 1kg",
-      "preco": 7.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 33,
-      "nome": "Tomate 1kg",
-      "preco": 7.70,
-      "mercadoId": 3
-    },
-    {
-      "id": 34,
-      "nome": "Tomate 1kg",
-      "preco": 8.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 35,
-      "nome": "Tomate 1kg",
-      "preco": 8.00,
-      "mercadoId": 5
-    },
-    {
-      "id": 36,
-      "nome": "Pão 500g",
-      "preco": 5.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 37,
-      "nome": "Pão 500g",
-      "preco": 5.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 38,
-      "nome": "Pão 500g",
-      "preco": 5.70,
-      "mercadoId": 3
-    },
-    {
-      "id": 39,
-      "nome": "Pão 500g",
-      "preco": 6.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 40,
-      "nome": "Pão 500g",
-      "preco": 6.00,
-      "mercadoId": 5
-    },
-    {
-      "id": 41,
-      "nome": "Café 500g",
-      "preco": 12.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 42,
-      "nome": "Café 500g",
-      "preco": 11.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 43,
-      "nome": "Café 500g",
-      "preco": 12.20,
-      "mercadoId": 3
-    },
-    {
-      "id": 44,
-      "nome": "Café 500g",
-      "preco": 13.50,
-      "mercadoId": 4
-    },
-    {
-      "id": 45,
-      "nome": "Café 500g",
-      "preco": 12.80,
-      "mercadoId": 5
-    },
-    {
-      "id": 46,
-      "nome": "Banana 1kg",
-      "preco": 4.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 47,
-      "nome": "Banana 1kg",
-      "preco": 4.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 48,
-      "nome": "Banana 1kg",
-      "preco": 4.70,
-      "mercadoId": 3
-    },
-    {
-      "id": 49,
-      "nome": "Banana 1kg",
-      "preco": 5.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 50,
-      "nome": "Banana 1kg",
-      "preco": 5.00,
-      "mercadoId": 5
-    },
-    {
-      "id": 51,
       "nome": "Açúcar 1kg",
       "preco": 4.20,
       "mercadoId": 1
     },
     {
-      "id": 52,
+      "id": 27,
       "nome": "Açúcar 1kg",
       "preco": 3.80,
       "mercadoId": 2
     },
     {
-      "id": 53,
+      "id": 28,
       "nome": "Açúcar 1kg",
       "preco": 4.00,
       "mercadoId": 3
     },
     {
-      "id": 54,
+      "id": 29,
       "nome": "Açúcar 1kg",
       "preco": 4.50,
       "mercadoId": 4
     },
     {
-      "id": 55,
+      "id": 30,
       "nome": "Açúcar 1kg",
       "preco": 4.10,
-      "mercadoId": 5
-    },
-    {
-      "id": 56,
-      "nome": "Óleo 900ml",
-      "preco": 6.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 57,
-      "nome": "Óleo 900ml",
-      "preco": 6.50,
-      "mercadoId": 2
-    },
-    {
-      "id": 58,
-      "nome": "Óleo 900ml",
-      "preco": 6.70,
-      "mercadoId": 3
-    },
-    {
-      "id": 59,
-      "nome": "Óleo 900ml",
-      "preco": 7.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 60,
-      "nome": "Óleo 900ml",
-      "preco": 6.80,
-      "mercadoId": 5
-    },
-    {
-      "id": 61,
-      "nome": "Manteiga 200g",
-      "preco": 8.90,
-      "mercadoId": 1
-    },
-    {
-      "id": 62,
-      "nome": "Manteiga 200g",
-      "preco": 8.20,
-      "mercadoId": 2
-    },
-    {
-      "id": 63,
-      "nome": "Manteiga 200g",
-      "preco": 8.50,
-      "mercadoId": 3
-    },
-    {
-      "id": 64,
-      "nome": "Manteiga 200g",
-      "preco": 9.20,
-      "mercadoId": 4
-    },
-    {
-      "id": 65,
-      "nome": "Manteiga 200g",
-      "preco": 8.80,
       "mercadoId": 5
     }
   ],
